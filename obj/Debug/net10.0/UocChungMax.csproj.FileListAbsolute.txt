@@ -1,0 +1,14 @@
+C:\Users\hopbq\Documents\UocChungMax\bin\Debug\net10.0\UocChungMax.exe
+C:\Users\hopbq\Documents\UocChungMax\bin\Debug\net10.0\UocChungMax.deps.json
+C:\Users\hopbq\Documents\UocChungMax\bin\Debug\net10.0\UocChungMax.runtimeconfig.json
+C:\Users\hopbq\Documents\UocChungMax\bin\Debug\net10.0\UocChungMax.dll
+C:\Users\hopbq\Documents\UocChungMax\bin\Debug\net10.0\UocChungMax.pdb
+C:\Users\hopbq\Documents\UocChungMax\obj\Debug\net10.0\UocChungMax.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\hopbq\Documents\UocChungMax\obj\Debug\net10.0\UocChungMax.AssemblyInfoInputs.cache
+C:\Users\hopbq\Documents\UocChungMax\obj\Debug\net10.0\UocChungMax.AssemblyInfo.cs
+C:\Users\hopbq\Documents\UocChungMax\obj\Debug\net10.0\UocChungMax.csproj.CoreCompileInputs.cache
+C:\Users\hopbq\Documents\UocChungMax\obj\Debug\net10.0\UocChungMax.dll
+C:\Users\hopbq\Documents\UocChungMax\obj\Debug\net10.0\refint\UocChungMax.dll
+C:\Users\hopbq\Documents\UocChungMax\obj\Debug\net10.0\UocChungMax.pdb
+C:\Users\hopbq\Documents\UocChungMax\obj\Debug\net10.0\UocChungMax.genruntimeconfig.cache
+C:\Users\hopbq\Documents\UocChungMax\obj\Debug\net10.0\ref\UocChungMax.dll
